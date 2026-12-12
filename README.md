@@ -6,4 +6,4 @@ Software Developer & Technical Consultant (Athens, Greece) · BSc Informatics (U
 - **Diavgeia-to-RSS Bridge:** Go Windows service converting Greek government transparency portal searches into RSS feeds.
 - **Innovation Funding Calls Portal:** Vue 3, Vite, and Tailwind CSS site compiling Markdown funding-call documents into browsable web pages.
 
-**Stack:** Go, Python, SQL (PostgreSQL/PL/pgSQL), Vue 3, C# (NUnit), Docker
+**Stack:** C# (NUnit), Docker, SQL (PostgreSQL/PL/pgSQL), Vue 3, Go, Python 
